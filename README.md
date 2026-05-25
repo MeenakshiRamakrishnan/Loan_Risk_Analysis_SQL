@@ -1,3 +1,5 @@
+![SQL Project](screenshots/query8_Final_Business_Analysis.png)
+
 # Loan Risk Analysis using SQL
 
 ## Project Overview
